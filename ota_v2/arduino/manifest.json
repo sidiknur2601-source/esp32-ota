@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "published_at": "2026-12-04T05:56:42Z",
+  "size": 993328,
+  "sha256": "16e98b0a82998a683fb7bbe8b9b7b18981d1ade11a82f38c5cf44fe78e41a060",
+  "file": "firmware.bin",
+  "notes": "Pembaruan firmware OTA ESP32"
+}
